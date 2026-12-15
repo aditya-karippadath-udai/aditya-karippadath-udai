@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Aditya — Full Stack Developer Header</title>
+  <desc id="svg-desc">Futuristic dark cyberpunk developer profile banner featuring ADITYA, FULL STACK DEVELOPER, subtitle Building Software | Exploring Technology | Creating Solutions, and animated circuit, hexagonal, and glowing particle vector artwork.</desc>
+
+  <style>
+    .bg-base { fill: #080B12; }
+    .panel-navy { fill: #0D1117; stroke: #00D9FF; stroke-opacity: 0.18; stroke-width: 1; }
+    .grid-line { stroke: #00D9FF; stroke-opacity: 0.065; stroke-width: 1; }
+
+    .title-name {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 72px;
+      font-weight: 800;
+      letter-spacing: 8px;
+      fill: url(#nameGrad);
+    }
+
+    .role-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 5px;
+      fill: #FFFFFF;
+    }
+
+    .subtitle-text {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      fill: #94A3B8;
+    }
+
+    .subtitle-pipe {
+      fill: #00FF99;
+      font-weight: 700;
+    }
+
+    .circuit-path {
+      fill: none;
+      stroke: #00D9FF;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.65;
+    }
+
+    .circuit-pulse {
+      fill: none;
+      stroke: url(#blueGreenGrad);
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 28 140;
+      animation: pulseTravel 6s linear infinite;
+    }
+
+    .circuit-pulse-alt {
+      fill: none;
+      stroke: #00FF99;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-dasharray: 20 150;
+      animation: pulseTravelReverse 7.5s linear infinite;
+    }
+
+    .hex-outline {
+      fill: none;
+      stroke: #8B5CF6;
+      stroke-width: 1.5;
+      opacity: 0.55;
+    }
+
+    .hex-cyan {
+      fill: none;
+      stroke: #00D9FF;
+      stroke-width: 1.35;
+      opacity: 0.65;
+    }
+
+    .float-slow {
+      animation: floatY 7s ease-in-out infinite;
+    }
+
+    .float-med {
+      animation: floatY 5.2s ease-in-out infinite;
+    }
+
+    .particle-1 {
+      animation: driftA 9s ease-in-out infinite;
+    }
+
+    .particle-2 {
+      animation: driftB 11s ease-in-out infinite;
+    }
+
+    .particle-3 {
+      animation: driftA 7.5s ease-in-out infinite reverse;
+    }
+
+    @keyframes pulseTravel {
+      0% { stroke-dashoffset: 168; opacity: 0.25; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.25; }
+    }
+
+    @keyframes pulseTravelReverse {
+      0% { stroke-dashoffset: 0; opacity: 0.25; }
+      50% { opacity: 0.95; }
+      100% { stroke-dashoffset: -170; opacity: 0.25; }
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
+      50% { transform: translate(-8px, -10px); opacity: 1; }
+    }
+
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.4; }
+      50% { transform: translate(9px, 8px); opacity: 0.95; }
+    }
+  </style>
+
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="76%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="greenAccentGlow" cx="22%" cy="55%" r="32%">
+      <stop offset="0%" stop-color="#00FF99" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="68%" stop-color="#E2F8FF" />
+      <stop offset="100%" stop-color="#00D9FF" />
+    </linearGradient>
+
+    <linearGradient id="blueGreenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF">
+        <animate attributeName="stop-color" values="#00D9FF;#00FF99;#8B5CF6;#00D9FF" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00FF99">
+        <animate attributeName="stop-color" values="#00FF99;#00D9FF;#00FF99" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="accentBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="55%" stop-color="#00FF99" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+
+    
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="subtleHalo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" class="grid-line" fill="none" />
+      <circle cx="0" cy="0" r="1" fill="#00D9FF" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="300" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" fill="url(#cyberGrid)" />
+  <rect width="1200" height="300" fill="url(#cyanGlow)" />
+  <rect width="1200" height="300" fill="url(#greenAccentGlow)" />
+
+  
+  <line x1="28" y1="18" x2="1172" y2="18" stroke="#00D9FF" stroke-opacity="0.16" stroke-width="1" />
+  <line x1="28" y1="282" x2="1172" y2="282" stroke="#8B5CF6" stroke-opacity="0.18" stroke-width="1" />
+  <rect x="28" y="18" width="4" height="264" fill="url(#accentBarGrad)" opacity="0.85" />
+
+  
+  <g transform="translate(76, 0)">
+    
+    <text x="2" y="66" fill="#00FF99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="3.5" opacity="0.85">
+      // SYSTEM.ARCHITECT.PROFILE
+    </text>
+
+    
+    <text x="0" y="142" class="title-name" filter="url(#softGlow)">ADITYA</text>
+
+    
+    <rect x="2" y="158" width="240" height="2.5" rx="1.25" fill="url(#accentBarGrad)" />
+
+    
+    <text x="2" y="192" class="role-text">FULL STACK DEVELOPER</text>
+
+    
+    <text x="2" y="226" class="subtitle-text">
+      Building Software <tspan class="subtitle-pipe">|</tspan> Exploring Technology <tspan class="subtitle-pipe">|</tspan> Creating Solutions
+    </text>
+  </g>
+
+  
+  <g transform="translate(650, 0)">
+    
+    <polygon points="245,32 455,32 505,150 455,268 245,268 195,150" fill="#0D1117" fill-opacity="0.55" stroke="#00D9FF" stroke-opacity="0.14" stroke-width="1" />
+
+    
+    <path d="M 10 88 L 115 88 L 152 125 L 235 125" class="circuit-path" />
+    <path d="M 10 88 L 115 88 L 152 125 L 235 125" class="circuit-pulse" />
+
+    <path d="M 35 215 L 135 215 L 175 175 L 250 175" class="circuit-path" />
+    <path d="M 35 215 L 135 215 L 175 175 L 250 175" class="circuit-pulse-alt" />
+
+    <path d="M 390 66 L 470 66 L 512 108 L 512 192 L 470 234 L 390 234" class="circuit-path" />
+    <path d="M 390 66 L 470 66 L 512 108 L 512 192 L 470 234 L 390 234" class="circuit-pulse" />
+
+    <path d="M 210 52 L 265 52 L 292 79" class="circuit-path" />
+    <path d="M 210 248 L 265 248 L 292 221" class="circuit-path" />
+
+    
+    <g filter="url(#softGlow)">
+      <circle cx="10" cy="88" r="3.5" fill="#00D9FF" />
+      <circle cx="235" cy="125" r="4" fill="#00FF99" />
+      <circle cx="35" cy="215" r="3.5" fill="#8B5CF6" />
+      <circle cx="250" cy="175" r="4" fill="#00D9FF" />
+      <circle cx="512" cy="150" r="4" fill="#00FF99" />
+      <circle cx="210" cy="52" r="3" fill="#00D9FF" />
+      <circle cx="210" cy="248" r="3" fill="#8B5CF6" />
+    </g>
+
+    
+    <g class="float-slow" transform="translate(345, 150)">
+      
+      <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" class="hex-outline" filter="url(#subtleHalo)" />
+      
+      <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" class="hex-cyan" />
+      
+      <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="url(#blueGreenGrad)" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.4" />
+      
+      <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" filter="url(#softGlow)" />
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#00D9FF" stroke-width="1" stroke-dasharray="4 3" />
+    </g>
+
+    
+    <g class="float-med" transform="translate(252, 92)">
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" class="hex-cyan" />
+      <circle cx="0" cy="0" r="2.5" fill="#00D9FF" />
+    </g>
+
+    <g class="float-med" transform="translate(438, 206)">
+      <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" class="hex-outline" />
+      <circle cx="0" cy="0" r="2.5" fill="#00FF99" />
+    </g>
+
+    
+    <circle cx="165" cy="64" r="2.5" fill="#00D9FF" class="particle-1" />
+    <circle cx="195" cy="236" r="2" fill="#00FF99" class="particle-2" />
+    <circle cx="468" cy="96" r="2.5" fill="#8B5CF6" class="particle-3" />
+    <circle cx="288" cy="236" r="2" fill="#00D9FF" class="particle-1" />
+    <circle cx="486" cy="152" r="2" fill="#00FF99" class="particle-2" />
+    <circle cx="132" cy="152" r="2.2" fill="#8B5CF6" class="particle-3" />
+  </g>
+</svg>
