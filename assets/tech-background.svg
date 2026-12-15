@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="bg-title bg-desc">
+  <title id="bg-title">Futuristic Technology Background</title>
+  <desc id="bg-desc">Decorative dark technology background with deep black and navy gradient, digital grid, hexagonal outlines, circuit connections, data-flow lines, pulsating cyan and neon-green nodes, and floating particles.</desc>
+
+  <style>
+    .grid-stroke {
+      stroke: #00D9FF;
+      stroke-opacity: 0.055;
+      stroke-width: 1;
+    }
+
+    .circuit-base {
+      fill: none;
+      stroke: #00D9FF;
+      stroke-width: 1.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.28;
+    }
+
+    .net-link {
+      fill: none;
+      stroke: #8B5CF6;
+      stroke-width: 1;
+      stroke-dasharray: 4 6;
+      opacity: 0.35;
+    }
+
+    .flow-cyan {
+      fill: none;
+      stroke: url(#cyanGreenFlow);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-dasharray: 34 175;
+      animation: flowForward 8.5s linear infinite;
+    }
+
+    .flow-green {
+      fill: none;
+      stroke: #00FF99;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-dasharray: 24 190;
+      animation: flowBackward 10.5s linear infinite;
+    }
+
+    .flow-purple {
+      fill: none;
+      stroke: #8B5CF6;
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-dasharray: 28 180;
+      animation: flowForward 12s linear infinite;
+    }
+
+    .node-cyan {
+      fill: #00D9FF;
+      animation: nodePulseA 4.2s ease-in-out infinite;
+    }
+
+    .node-green {
+      fill: #00FF99;
+      animation: nodePulseB 5.1s ease-in-out infinite;
+    }
+
+    .hex-ring-a {
+      fill: none;
+      stroke: #00D9FF;
+      stroke-width: 1.2;
+      opacity: 0.35;
+      animation: hexDriftA 9s ease-in-out infinite;
+    }
+
+    .hex-ring-b {
+      fill: none;
+      stroke: #8B5CF6;
+      stroke-width: 1.2;
+      opacity: 0.35;
+      animation: hexDriftB 11s ease-in-out infinite;
+    }
+
+    .hex-ring-c {
+      fill: none;
+      stroke: #00FF99;
+      stroke-width: 1.1;
+      opacity: 0.3;
+      animation: hexDriftA 8s ease-in-out infinite reverse;
+    }
+
+    .p-drift-a {
+      animation: particleMoveA 9.5s ease-in-out infinite;
+    }
+
+    .p-drift-b {
+      animation: particleMoveB 11.5s ease-in-out infinite;
+    }
+
+    @keyframes flowForward {
+      0% { stroke-dashoffset: 209; opacity: 0.25; }
+      50% { opacity: 0.95; }
+      100% { stroke-dashoffset: 0; opacity: 0.25; }
+    }
+
+    @keyframes flowBackward {
+      0% { stroke-dashoffset: 0; opacity: 0.25; }
+      50% { opacity: 0.9; }
+      100% { stroke-dashoffset: -214; opacity: 0.25; }
+    }
+
+    @keyframes nodePulseA {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes nodePulseB {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.95; }
+    }
+
+    @keyframes hexDriftA {
+      0%, 100% { transform: translateY(0px); opacity: 0.28; }
+      50% { transform: translateY(-5px); opacity: 0.6; }
+    }
+
+    @keyframes hexDriftB {
+      0%, 100% { transform: translateY(0px); opacity: 0.28; }
+      50% { transform: translateY(5px); opacity: 0.55; }
+    }
+
+    @keyframes particleMoveA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.35; }
+      50% { transform: translate(7px, -6px); opacity: 0.9; }
+    }
+
+    @keyframes particleMoveB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.3; }
+      50% { transform: translate(-7px, 6px); opacity: 0.85; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bgNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <radialGradient id="ambientLeft" cx="24%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.11" />
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambientRight" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#00FF99" stop-opacity="0.08" />
+      <stop offset="55%" stop-color="#00D9FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cyanGreenFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF">
+        <animate attributeName="stop-color" values="#00D9FF;#00FF99;#8B5CF6;#00D9FF" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00FF99">
+        <animate attributeName="stop-color" values="#00FF99;#00D9FF;#00FF99" dur="10s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <filter id="glowNode" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowLine" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" class="grid-stroke" fill="none" />
+      <circle cx="0" cy="0" r="1" fill="#00D9FF" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="350" fill="url(#bgNavy)" />
+  <rect width="1200" height="350" fill="url(#techGrid)" />
+  <rect width="1200" height="350" fill="url(#ambientLeft)" />
+  <rect width="1200" height="350" fill="url(#ambientRight)" />
+
+  
+  <g id="network-mesh">
+    <line x1="140" y1="85" x2="290" y2="145" class="net-link" />
+    <line x1="290" y1="145" x2="465" y2="95" class="net-link" />
+    <line x1="290" y1="145" x2="420" y2="255" class="net-link" />
+    <line x1="735" y1="90" x2="905" y2="175" class="net-link" />
+    <line x1="905" y1="175" x2="1075" y2="115" class="net-link" />
+    <line x1="905" y1="175" x2="780" y2="265" class="net-link" />
+  </g>
+
+  
+  <g id="circuit-and-flows">
+    
+    <path d="M 35 72 L 140 72 L 172 104 L 330 104" class="circuit-base" />
+    <path d="M 35 72 L 140 72 L 172 104 L 330 104" class="flow-cyan" filter="url(#glowLine)" />
+
+    
+    <path d="M 65 278 L 185 278 L 220 243 L 395 243" class="circuit-base" />
+    <path d="M 65 278 L 185 278 L 220 243 L 395 243" class="flow-green" filter="url(#glowLine)" />
+
+    
+    <path d="M 460 175 L 555 175 L 582 148 L 618 148 L 645 175 L 740 175" class="circuit-base" />
+    <path d="M 460 175 L 555 175 L 582 148 L 618 148 L 645 175 L 740 175" class="flow-purple" filter="url(#glowLine)" />
+
+    
+    <path d="M 810 82 L 955 82 L 990 117 L 1160 117" class="circuit-base" />
+    <path d="M 810 82 L 955 82 L 990 117 L 1160 117" class="flow-cyan" filter="url(#glowLine)" />
+
+    
+    <path d="M 835 268 L 975 268 L 1012 231 L 1145 231" class="circuit-base" />
+    <path d="M 835 268 L 975 268 L 1012 231 L 1145 231" class="flow-green" filter="url(#glowLine)" />
+  </g>
+
+  
+  <g id="hexagons">
+    <g transform="translate(290, 145)">
+      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" class="hex-ring-a" />
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" class="hex-ring-b" />
+    </g>
+
+    <g transform="translate(600, 175)">
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" class="hex-ring-b" />
+      <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" class="hex-ring-c" />
+    </g>
+
+    <g transform="translate(905, 175)">
+      <polygon points="0,-44 38,-22 38,22 0,44 -38,22 -38,-22" class="hex-ring-c" />
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" class="hex-ring-a" />
+    </g>
+
+    <g transform="translate(120, 200)">
+      <polygon points="0,-20 17,-10 17,10 0,20 -17,10 -17,-10" class="hex-ring-b" />
+    </g>
+
+    <g transform="translate(1080, 175)">
+      <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" class="hex-ring-a" />
+    </g>
+  </g>
+
+  
+  <g id="nodes">
+    <circle cx="35" cy="72" r="3.5" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="330" cy="104" r="3" class="node-green" filter="url(#glowNode)" />
+    <circle cx="65" cy="278" r="3.5" class="node-green" filter="url(#glowNode)" />
+    <circle cx="395" cy="243" r="3" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="290" cy="145" r="4" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="600" cy="175" r="4" class="node-green" filter="url(#glowNode)" />
+    <circle cx="905" cy="175" r="4" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="810" cy="82" r="3" class="node-green" filter="url(#glowNode)" />
+    <circle cx="1160" cy="117" r="3.5" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="835" cy="268" r="3" class="node-cyan" filter="url(#glowNode)" />
+    <circle cx="1145" cy="231" r="3.5" class="node-green" filter="url(#glowNode)" />
+  </g>
+
+  
+  <g id="particles">
+    <circle cx="210" cy="56" r="2" fill="#00D9FF" class="p-drift-a" />
+    <circle cx="375" cy="145" r="1.8" fill="#00FF99" class="p-drift-b" />
+    <circle cx="515" cy="82" r="2" fill="#8B5CF6" class="p-drift-a" />
+    <circle cx="685" cy="255" r="1.8" fill="#00D9FF" class="p-drift-b" />
+    <circle cx="765" cy="125" r="2" fill="#00FF99" class="p-drift-a" />
+    <circle cx="985" cy="64" r="1.8" fill="#8B5CF6" class="p-drift-b" />
+    <circle cx="1040" cy="285" r="2" fill="#00D9FF" class="p-drift-a" />
+    <circle cx="245" cy="302" r="1.8" fill="#00FF99" class="p-drift-b" />
+  </g>
+</svg>
