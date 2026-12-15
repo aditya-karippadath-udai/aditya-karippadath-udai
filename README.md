@@ -48,49 +48,84 @@
 <!--              TECH STACK                      -->
 <!-- ============================================ -->
 
+<!-- TECH STACK -->
+
 <div align="center">
-  <img src="./assets/tech-background.svg"
-       width="100%"
-       alt="Technology Background"/>
+
+<img src="./assets/tech-stack.svg" width="100%" alt="Technology Stack"/>
+
+# 🛠️ Tech Stack & Tools
+
+*Technologies I use to build, develop and create.*
+
 </div>
 
-## 🛠️ Tech Stack
+### 💻 Programming Languages
 
-### Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,rust,html,css" />
-</p>
+<img src="[https://skillicons.dev/icons?i=java,python,js,ts,rust,kotlin,html,css&theme=dark](https://skillicons.dev/icons?i=java,python,js,ts,rust,kotlin,html,css\&theme=dark)" />
 
-### Frontend Development
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux" />
-</p>
+### 🎨 Frontend Development
 
-### Backend Development
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
+<img src="[https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,tauri&theme=dark](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,tauri\&theme=dark)" />
 
-### Database & Storage
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase" />
-</p>
+### ⚙️ Backend Development
 
-### Tools & Platforms
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,postman,bash" />
-</p>
+<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi\&theme=dark)" />
 
-### AI & Machine Learning
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch" />
-</p>
+### 🗄️ Database & Storage
+
+<div align="center">
+
+<img src="[https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase\&theme=dark)" />
+
+</div>
+
+### 🤖 AI & Machine Learning
+
+<div align="center">
+
+<img src="[https://skillicons.dev/icons?i=pytorch&theme=dark](https://skillicons.dev/icons?i=pytorch\&theme=dark)" />
+
+</div>
+
+### 🔧 Developer Tools & Platforms
+
+<div align="center">
+
+<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,vscode,postman\&theme=dark)" />
+
+</div>
+
+### 📊 Visualization & Other Technologies
+
+<div align="center">
+
+<img src="[https://skillicons.dev/icons?i=d3&theme=dark](https://skillicons.dev/icons?i=d3\&theme=dark)" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Always exploring new technologies and building something new.**
+
+<img src="[https://img.shields.io/badge/Code-Java%20%7C%20Python%20%7C%20TypeScript-00D9FF?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/Code-Java%20%7C%20Python%20%7C%20TypeScript-00D9FF?style=flat-square\&labelColor=0D1117)"/> \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-00FF99?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-00FF99?style=flat-square\&labelColor=0D1117)"/>
+
+</div>
+
 
 ---
 
