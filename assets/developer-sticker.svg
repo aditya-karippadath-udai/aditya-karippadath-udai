@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="mascot-title mascot-desc">
+  <title id="mascot-title">Futuristic Developer Mascot Sticker</title>
+  <desc id="mascot-desc">Cute futuristic developer in a black hoodie with electric blue and neon green accents and modern headphones sitting before a glowing dark monitor with code, surrounded by floating programming symbols and particles.</desc>
+
+  <style>
+    .float-mascot {
+      animation: mascotBob 5.4s ease-in-out infinite;
+    }
+
+    .cursor-blink {
+      animation: blinkCursor 1.1s steps(1, end) infinite;
+    }
+
+    .sym-float-a {
+      animation: symDriftA 6.2s ease-in-out infinite;
+    }
+
+    .sym-float-b {
+      animation: symDriftB 7.4s ease-in-out infinite;
+    }
+
+    .sym-float-c {
+      animation: symDriftA 5.8s ease-in-out infinite reverse;
+    }
+
+    .dot-pulse-a {
+      animation: dotFloatA 6.5s ease-in-out infinite;
+    }
+
+    .dot-pulse-b {
+      animation: dotFloatB 8s ease-in-out infinite;
+    }
+
+    @keyframes mascotBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.1; }
+    }
+
+    @keyframes symDriftA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(0px, -6px); }
+    }
+
+    @keyframes symDriftB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(0px, 5px); }
+    }
+
+    @keyframes dotFloatA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
+      50% { transform: translate(-3px, -5px); opacity: 1; }
+    }
+
+    @keyframes dotFloatB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.4; }
+      50% { transform: translate(3px, -4px); opacity: 0.95; }
+    }
+  </style>
+
+  <defs>
+    
+    <radialGradient id="screenGlow" cx="62%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auraGlow" cx="50%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.14" />
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131926" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <linearGradient id="skinLit" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#F6C8A8" />
+      <stop offset="65%" stop-color="#E5AD8A" />
+      <stop offset="100%" stop-color="#9BE7FF" />
+    </linearGradient>
+
+    <linearGradient id="neonTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#00FF99" />
+    </linearGradient>
+
+    <linearGradient id="screenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <linearGradient id="pyBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+
+    <linearGradient id="pyGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF99" />
+      <stop offset="100%" stop-color="#00D9FF" />
+    </linearGradient>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowTight" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <circle cx="150" cy="152" r="126" fill="url(#auraGlow)" />
+  <circle cx="182" cy="162" r="95" fill="url(#screenGlow)" />
+
+  
+  <g class="sym-float-a" filter="url(#glowTight)">
+    <text x="26" y="74" fill="#00D9FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">&lt;/&gt;</text>
+  </g>
+
+  <g class="sym-float-b" filter="url(#glowTight)">
+    <text x="234" y="64" fill="#00FF99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700">{ }</text>
+  </g>
+
+  <g class="sym-float-c" transform="translate(26, 158)" filter="url(#glowTight)">
+    <rect x="0" y="0" width="40" height="22" rx="4" fill="#0D1117" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="6" y="15" fill="#00FF99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">&gt;_</text>
+    <rect x="23" y="7" width="8" height="9" rx="1" fill="#00D9FF" class="cursor-blink" />
+  </g>
+
+  
+  <g class="sym-float-b" transform="translate(154, 24)" filter="url(#glowTight)">
+    <path d="M 10 0 C 4 0 3 3 3 7 L 3 10 L 11 10 L 11 12 L 0 12 C 0 12 -2 15 -2 19 C -2 23 1 25 5 25 L 7 25 L 7 20 C 7 17 9 15 12 15 L 19 15 C 21 15 23 13 23 11 L 23 4 C 23 1 18 0 10 0 Z" fill="url(#pyBlue)" />
+    <circle cx="7.5" cy="4.5" r="1.4" fill="#080B12" />
+    <path d="M 13 28 C 19 28 20 25 20 21 L 20 18 L 12 18 L 12 16 L 23 16 C 23 16 25 13 25 9 C 25 5 22 3 18 3 L 16 3 L 16 8 C 16 11 14 13 11 13 L 4 13 C 2 13 0 15 0 17 L 0 24 C 0 27 5 28 13 28 Z" fill="url(#pyGreen)" />
+    <circle cx="15.5" cy="23.5" r="1.4" fill="#080B12" />
+  </g>
+
+  
+  <g class="sym-float-a" filter="url(#glowTight)">
+    <text x="256" y="138" fill="#8B5CF6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">[ ]</text>
+  </g>
+
+  
+  <circle cx="58" cy="116" r="2.2" fill="#00FF99" class="dot-pulse-a" />
+  <circle cx="242" cy="102" r="2" fill="#00D9FF" class="dot-pulse-b" />
+  <circle cx="268" cy="182" r="2.2" fill="#00FF99" class="dot-pulse-a" />
+  <circle cx="104" cy="36" r="2" fill="#8B5CF6" class="dot-pulse-b" />
+  <circle cx="212" cy="38" r="1.8" fill="#00D9FF" class="dot-pulse-a" />
+
+  
+  <g class="float-mascot">
+    
+    <rect x="44" y="226" width="212" height="10" rx="5" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1.2" />
+    <line x1="56" y1="236" x2="244" y2="236" stroke="url(#neonTrim)" stroke-width="1.5" stroke-opacity="0.65" />
+
+    
+    <g id="monitor">
+      
+      <rect x="184" y="198" width="16" height="28" rx="2" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.3" stroke-width="1.2" />
+      <rect x="168" y="222" width="48" height="5" rx="2.5" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.4" stroke-width="1.2" />
+
+      
+      <rect x="134" y="114" width="116" height="86" rx="9" fill="#080B12" stroke="#00D9FF" stroke-width="1.8" filter="url(#glowTight)" />
+      
+      <rect x="140" y="120" width="104" height="74" rx="5" fill="url(#screenBg)" />
+
+      
+      <circle cx="147" cy="126" r="2" fill="#8B5CF6" />
+      <circle cx="154" cy="126" r="2" fill="#00D9FF" />
+      <circle cx="161" cy="126" r="2" fill="#00FF99" />
+
+      
+      <rect x="146" y="135" width="28" height="3.2" rx="1.6" fill="#00D9FF" />
+      <rect x="178" y="135" width="38" height="3.2" rx="1.6" fill="#8B5CF6" />
+
+      <rect x="152" y="144" width="22" height="3.2" rx="1.6" fill="#00FF99" />
+      <rect x="178" y="144" width="46" height="3.2" rx="1.6" fill="#00D9FF" opacity="0.85" />
+
+      <rect x="152" y="153" width="34" height="3.2" rx="1.6" fill="#FFFFFF" opacity="0.75" />
+      <rect x="190" y="153" width="24" height="3.2" rx="1.6" fill="#00FF99" />
+
+      <rect x="152" y="162" width="42" height="3.2" rx="1.6" fill="#00D9FF" />
+      <rect x="198" y="162" width="18" height="3.2" rx="1.6" fill="#8B5CF6" />
+
+      <rect x="146" y="171" width="18" height="3.2" rx="1.6" fill="#00FF99" />
+      
+      <rect x="167" y="170" width="5.5" height="5.5" rx="1" fill="#00FF99" class="cursor-blink" filter="url(#glowTight)" />
+
+      
+      <polygon points="140,120 176,120 140,162" fill="#00D9FF" opacity="0.05" />
+    </g>
+
+    
+    <g id="developer">
+      
+      <path d="M 64 226 C 64 188 76 168 106 166 L 136 166 C 156 167 166 184 168 226 Z" fill="url(#hoodieGrad)" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1.5" />
+
+      
+      <path d="M 88 172 L 96 224" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" filter="url(#glowTight)" />
+      <path d="M 124 172 L 118 224" stroke="#00FF99" stroke-width="2" stroke-linecap="round" filter="url(#glowTight)" />
+      
+      <line x1="99" y1="170" x2="97" y2="194" stroke="#00D9FF" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="115" y1="170" x2="117" y2="194" stroke="#00FF99" stroke-width="1.8" stroke-linecap="round" />
+      
+      <path d="M 82 206 Q 107 213 132 206" fill="none" stroke="url(#neonTrim)" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+
+      
+      <path d="M 69 132 C 66 92 86 70 112 70 C 138 70 156 90 154 130 C 152 154 134 168 111 168 C 86 168 71 154 69 132 Z" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5" />
+
+      
+      <path d="M 79 124 C 79 96 93 82 112 82 C 131 82 144 96 144 122 C 144 144 130 158 112 158 C 93 158 79 144 79 124 Z" fill="url(#skinLit)" stroke="#080B12" stroke-width="1.5" />
+
+      
+      <path d="M 78 116 C 78 88 94 76 114 76 C 134 76 146 89 145 113 C 138 103 128 99 116 101 C 106 103 98 110 92 106 C 86 103 82 109 78 116 Z" fill="#080B12" />
+      
+      <path d="M 134 84 C 142 91 145 102 144 114" fill="none" stroke="#00D9FF" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+
+      
+      <circle cx="99" cy="122" r="3.2" fill="#080B12" />
+      <circle cx="100.2" cy="120.8" r="1.1" fill="#FFFFFF" />
+      <circle cx="124" cy="122" r="3.2" fill="#080B12" />
+      <circle cx="125.2" cy="120.8" r="1.1" fill="#FFFFFF" />
+
+      
+      <ellipse cx="92" cy="129" rx="4.5" ry="2.2" fill="#FF7AB6" opacity="0.28" />
+      <ellipse cx="131" cy="129" rx="4.5" ry="2.2" fill="#00D9FF" opacity="0.24" />
+      <path d="M 105 134 Q 112 140 119 134" fill="none" stroke="#080B12" stroke-width="2" stroke-linecap="round" />
+
+      
+      <path d="M 76 116 C 76 81 92 66 112 66 C 132 66 148 81 148 116" fill="none" stroke="#0D1117" stroke-width="5.5" stroke-linecap="round" />
+      <path d="M 80 105 C 86 78 98 70 112 70 C 126 70 138 78 144 105" fill="none" stroke="url(#neonTrim)" stroke-width="1.6" stroke-linecap="round" />
+
+      
+      <rect x="66" y="106" width="13" height="26" rx="6" fill="#0D1117" stroke="#00D9FF" stroke-width="1.6" filter="url(#glowTight)" />
+      <rect x="70" y="112" width="3" height="14" rx="1.5" fill="#00FF99" />
+
+      <rect x="145" y="106" width="13" height="26" rx="6" fill="#0D1117" stroke="#00FF99" stroke-width="1.6" filter="url(#glowTight)" />
+      <rect x="151" y="112" width="3" height="14" rx="1.5" fill="#00D9FF" />
+
+      
+      <path d="M 74 176 C 66 194 74 212 96 218" fill="none" stroke="url(#hoodieGrad)" stroke-width="14" stroke-linecap="round" />
+      <path d="M 74 176 C 66 194 74 212 96 218" fill="none" stroke="#00D9FF" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+      <circle cx="98" cy="219" r="5.5" fill="#F2C09E" />
+
+      <path d="M 146 176 C 156 194 148 212 128 218" fill="none" stroke="url(#hoodieGrad)" stroke-width="14" stroke-linecap="round" />
+      <path d="M 146 176 C 156 194 148 212 128 218" fill="none" stroke="#00FF99" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+      <circle cx="126" cy="219" r="5.5" fill="#9BE7FF" />
+    </g>
+
+    
+    <g transform="translate(88, 220)">
+      <rect x="0" y="0" width="54" height="6" rx="2" fill="#0D1117" stroke="#8B5CF6" stroke-width="1" />
+      <rect x="5" y="1.5" width="6" height="2.5" rx="0.8" fill="#00D9FF" />
+      <rect x="14" y="1.5" width="6" height="2.5" rx="0.8" fill="#00FF99" />
+      <rect x="23" y="1.5" width="16" height="2.5" rx="0.8" fill="#FFFFFF" opacity="0.4" />
+      <rect x="42" y="1.5" width="7" height="2.5" rx="0.8" fill="#00D9FF" />
+    </g>
+  </g>
+</svg>
