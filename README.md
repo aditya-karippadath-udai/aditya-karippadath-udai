@@ -3,8 +3,9 @@
 <!-- ============================================ -->
 
 <div align="center">
-
-<img src="./assets/header.svg" width="100%" alt="Developer Header"/>
+<div align="center">
+  <img src="./assets/header.svg" width="100%" alt="Aditya - Developer Header"/>
+</div>
 
 # Hey, I'm Aditya 👋
 
@@ -27,15 +28,17 @@
 
 ## 🚀 About Me
 
-<img align="right" src="./assets/developer-sticker.svg" width="180" alt="Developer Sticker"/>
+<img align="right"
+     src="./assets/developer-sticker.svg"
+     width="180"
+     alt="Developer Mascot"/>
 
-- 💻 Passionate about building useful software and developer tools.
-- 🌐 Interested in Full Stack Development and Backend Engineering.
-- 🦀 Exploring Rust and Tauri for cross-platform desktop applications.
-- 🐧 Linux enthusiast and Ubuntu user.
-- 🤖 Interested in AI, RAG systems and intelligent applications.
-- 🔧 Enjoy building browser extensions and productivity tools.
-- 📚 Always learning new technologies and improving my engineering skills.
+- 💻 Full Stack Developer
+- 🦀 Exploring Rust and Tauri.
+- 🐧 Linux and Ubuntu enthusiast.
+- 🤖 Interested in AI and RAG systems.
+- 🔧 Building developer tools and productivity applications.
+- 📚 Always learning and improving.
 
 <br clear="right"/>
 
@@ -44,6 +47,12 @@
 <!-- ============================================ -->
 <!--              TECH STACK                      -->
 <!-- ============================================ -->
+
+<div align="center">
+  <img src="./assets/tech-background.svg"
+       width="100%"
+       alt="Technology Background"/>
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -174,20 +183,12 @@ Android application for creating flowcharts and exporting them as PDF or images.
 ## 📈 Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya-karippadath-udai&bg_color=0D1117&color=00D9FF&line=00D9FF&point=00FF99&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
-
+  <img src="https://gitshine.com/graph?username=aditya-karippadath-udai&bg_color=0D1117&color=00D9FF&line=00D9FF&point=00FF99&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aditya-karippadath-udai&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%"/>
-
-</div>
 
 ---
 
@@ -221,12 +222,17 @@ Android application for creating flowcharts and exporting them as PDF or images.
 
 ---
 
+
 <div align="center">
 
-<img src="./assets/footer.svg" width="100%" alt="Footer"/>
+<img src="./assets/footer.svg"
+     width="100%"
+     alt="Building the Future"/>
 
 ### 💙 Thanks for visiting!
 
 **Building. Learning. Improving. Repeating.**
 
 </div>
+
+
