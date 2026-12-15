@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=java,python,js,ts,rust,kotlin,html,css&theme=dark](https://skillicons.dev/icons?i=java,python,js,ts,rust,kotlin,html,css\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,rust,kotlin,html,css&theme=dark" alt="Programming Languages" />
 
 </div>
 
@@ -72,7 +72,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,tauri&theme=dark](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,tauri\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,tauri&theme=dark" alt="Frontend Development" />
 
 </div>
 
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Development" />
 
 </div>
 
@@ -88,7 +88,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase&theme=dark" alt="Database and Storage" />
 
 </div>
 
@@ -96,7 +96,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=pytorch&theme=dark](https://skillicons.dev/icons?i=pytorch\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="AI and Machine Learning" />
 
 </div>
 
@@ -104,7 +104,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,vscode,postman\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,bash,vscode,postman&theme=dark" alt="Developer Tools" />
 
 </div>
 
@@ -112,7 +112,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=d3&theme=dark](https://skillicons.dev/icons?i=d3\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=d3&theme=dark" alt="Visualization" />
 
 </div>
 
@@ -122,7 +122,8 @@
 
 **Always exploring new technologies and building something new.**
 
-<img src="[https://img.shields.io/badge/Code-Java%20%7C%20Python%20%7C%20TypeScript-00D9FF?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/Code-Java%20%7C%20Python%20%7C%20TypeScript-00D9FF?style=flat-square\&labelColor=0D1117)"/> \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-00FF99?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-00FF99?style=flat-square\&labelColor=0D1117)"/>
+<img src="https://img.shields.io/badge/Code-Java%20%7C%20Python%20%7C%20TypeScript-00D9FF?style=flat-square&labelColor=0D1117" alt="Code badge"/>
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-00FF99?style=flat-square&labelColor=0D1117" alt="Focus badge"/>
 
 </div>
 
