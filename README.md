@@ -111,6 +111,17 @@ Android application for creating flowcharts and exporting them as PDF or images.
 </tr>
 </table>
 
+<div align="center">
+
+<img
+  src="./assets/featured-projects.svg"
+  width="100%"
+  alt="Featured Projects Showcase"
+/>
+
+</div>
+
+
 ---
 
 <!-- ============================================ -->
