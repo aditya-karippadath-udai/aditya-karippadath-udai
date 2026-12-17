@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" width="1200" height="1080" role="img" aria-labelledby="stack-dash-title stack-dash-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1120" width="1200" height="1120" role="img" aria-labelledby="stack-dash-title stack-dash-desc">
   <title id="stack-dash-title">Tech Stack &amp; Tools Command Center</title>
-  <desc id="stack-dash-desc">Futuristic dark developer dashboard displaying Tech Stack &amp; Tools with glassmorphic category cards for Programming Languages, Frontend Development, Backend Development, Database &amp; Storage, AI &amp; Machine Learning, Developer Tools &amp; Platforms, and Visualization, plus animated circuits, glowing particles, status indicator, and footer.</desc>
+  <desc id="stack-dash-desc">Futuristic dark developer dashboard displaying Tech Stack &amp; Tools with detailed vector icons and glassmorphic category cards for Programming Languages, Frontend Development, Backend Development, Database &amp; Storage, AI &amp; Machine Learning, Developer Tools &amp; Platforms, and Visualization.</desc>
 
   <style>
     .bg-grid {
@@ -73,7 +73,7 @@
 
     .tech-label {
       font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 600;
       fill: #E2E8F0;
     }
@@ -169,12 +169,12 @@
 
     @keyframes iconBob {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-2px); }
+      50% { transform: translateY(-2.5px); }
     }
 
     @keyframes iconBobAlt {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(2px); }
+      50% { transform: translateY(2.5px); }
     }
 
     @keyframes pDrift1 {
@@ -194,7 +194,6 @@
   </style>
 
   <defs>
-    
     <linearGradient id="animatedBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#080B12">
         <animate attributeName="stop-color" values="#080B12;#0D1117;#080B12" dur="10s" repeatCount="indefinite" />
@@ -263,57 +262,53 @@
   </defs>
 
   
-  <rect width="1200" height="1080" rx="14" fill="url(#animatedBg)" />
-  <rect width="1200" height="1080" rx="14" fill="url(#dashGrid)" />
-  <rect width="1200" height="1080" rx="14" fill="url(#topAmbient)" />
-  <rect width="1200" height="1080" rx="14" fill="url(#bottomAmbient)" />
+  <rect width="1200" height="1120" rx="14" fill="url(#animatedBg)" />
+  <rect width="1200" height="1120" rx="14" fill="url(#dashGrid)" />
+  <rect width="1200" height="1120" rx="14" fill="url(#topAmbient)" />
+  <rect width="1200" height="1120" rx="14" fill="url(#bottomAmbient)" />
 
   
-  <rect x="16" y="16" width="1168" height="1048" rx="12" fill="none" stroke="url(#accentBar)" stroke-opacity="0.45" stroke-width="1.2" />
+  <rect x="16" y="16" width="1168" height="1088" rx="12" fill="none" stroke="url(#accentBar)" stroke-opacity="0.45" stroke-width="1.2" />
 
   
   <g id="inter-category-connections">
-    <path d="M 600 132 L 600 176" class="bus-line" />
-    <path d="M 600 132 L 600 176" class="bus-pulse" />
+    <path d="M 600 132 L 600 156" class="bus-line" />
+    <path d="M 600 132 L 600 156" class="bus-pulse" />
 
-    <path d="M 300 448 L 300 492 L 900 492 L 900 448" class="bus-line" />
-    <path d="M 300 448 L 300 492 L 900 492 L 900 448" class="bus-pulse" />
+    <path d="M 300 468 L 300 500 L 900 500 L 900 468" class="bus-line" />
+    <path d="M 300 468 L 300 500 L 900 500 L 900 468" class="bus-pulse" />
 
-    <path d="M 300 724 L 300 768 L 900 768 L 900 724" class="bus-line" />
-    <path d="M 300 724 L 300 768 L 900 768 L 900 724" class="bus-pulse-rev" />
+    <path d="M 300 732 L 300 764 L 900 764 L 900 732" class="bus-line" />
+    <path d="M 300 732 L 300 764 L 900 764 L 900 732" class="bus-pulse-rev" />
 
-    <path d="M 600 946 L 600 986" class="bus-line" />
-    <path d="M 600 946 L 600 986" class="bus-pulse" />
+    <path d="M 600 916 L 600 944" class="bus-line" />
+    <path d="M 600 916 L 600 944" class="bus-pulse" />
   </g>
 
   
   <g id="particles">
     <circle cx="110" cy="70" r="2.2" fill="#00D9FF" class="particle-1" />
     <circle cx="1090" cy="82" r="2.2" fill="#00FF99" class="particle-2" />
-    <circle cx="155" cy="470" r="2" fill="#8B5CF6" class="particle-1" />
-    <circle cx="1045" cy="472" r="2" fill="#00D9FF" class="particle-2" />
-    <circle cx="145" cy="746" r="2" fill="#00FF99" class="particle-2" />
+    <circle cx="155" cy="484" r="2" fill="#8B5CF6" class="particle-1" />
+    <circle cx="1045" cy="484" r="2" fill="#00D9FF" class="particle-2" />
+    <circle cx="145" cy="748" r="2" fill="#00FF99" class="particle-2" />
     <circle cx="1055" cy="748" r="2" fill="#8B5CF6" class="particle-1" />
-    <circle cx="210" cy="968" r="2" fill="#00D9FF" class="particle-1" />
-    <circle cx="990" cy="968" r="2" fill="#00FF99" class="particle-2" />
+    <circle cx="210" cy="932" r="2" fill="#00D9FF" class="particle-1" />
+    <circle cx="990" cy="932" r="2" fill="#00FF99" class="particle-2" />
   </g>
 
   
   <g id="header-section">
-    
     <rect x="44" y="38" width="168" height="26" rx="6" fill="#080B12" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1" />
     <text x="56" y="55" fill="#00D9FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">&gt;_ STACK.MATRIX.V2</text>
 
-    
     <rect x="1008" y="38" width="148" height="26" rx="13" fill="#080B12" stroke="#00FF99" stroke-opacity="0.55" stroke-width="1" />
     <circle cx="1024" cy="51" r="4" class="status-dot" filter="url(#glowStrong)" />
     <text x="1036" y="55" class="status-text">SYSTEM ONLINE</text>
 
-    
     <text x="600" y="84" text-anchor="middle" class="dash-title" filter="url(#glowSoft)">TECH STACK &amp; TOOLS</text>
     <text x="600" y="108" text-anchor="middle" class="dash-subtitle">Technologies I use to build, develop and create.</text>
 
-    
     <line x1="260" y1="124" x2="940" y2="124" stroke="url(#accentBar)" stroke-width="1.5" />
     <rect x="460" y="122.5" width="280" height="3" rx="1.5" fill="#00FF99" opacity="0.85">
       <animate attributeName="x" values="340;580;340" dur="6s" repeatCount="indefinite" />
@@ -327,7 +322,7 @@
 
   
   <g id="card-languages" transform="translate(44, 156)">
-    <rect width="546" height="292" rx="12" class="card-bg card-border-cyan" />
+    <rect width="546" height="312" rx="12" class="card-bg card-border-cyan" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[01 // CORE.LANGUAGES]</text>
@@ -339,89 +334,105 @@
     <line x1="20" y1="60" x2="526" y2="60" stroke="#1E293B" stroke-width="1" />
 
     
-    <g transform="translate(20, 74)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 9)">
-        <path d="M 6 18 Q 12 14 18 18" fill="none" stroke="#00D9FF" stroke-width="1.6" stroke-linecap="round" />
-        <path d="M 4 21 L 20 21 L 18 24 L 6 24 Z" fill="#00FF99" />
-        <path d="M 20 15 Q 24 15 24 18 Q 24 20 20 20" fill="none" stroke="#00D9FF" stroke-width="1.5" />
+    <g transform="translate(20, 72)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 12 10 C 10 8 14 6 12 4" fill="none" stroke="#00D9FF" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M 18 10 C 16 8 20 6 18 4" fill="none" stroke="#00FF99" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M 9 13 L 23 13 L 21 22 C 20.5 23.5 19 24.5 16 24.5 C 13 24.5 11.5 23.5 11 22 Z" fill="#00D9FF" fill-opacity="0.22" stroke="#00D9FF" stroke-width="1.5" />
+        <path d="M 23 15 C 26.5 15 26.5 19.5 23 19.5" fill="none" stroke="#00FF99" stroke-width="1.5" stroke-linecap="round" />
+        <ellipse cx="16" cy="26.5" rx="9" ry="2" fill="none" stroke="#8B5CF6" stroke-width="1.4" />
       </g>
-      <text x="44" y="25" class="tech-label">Java</text>
+      <text x="52" y="28" class="tech-label">Java</text>
     </g>
 
     
-    <g transform="translate(282, 74)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 9)">
-        <path d="M 11 3 C 7 3 6 5 6 8 L 6 10 L 12 10 L 12 11.5 L 4 11.5 L 4 17 C 4 19.5 6 21 9 21 L 11 21 L 11 17 C 11 15 12.5 14 14.5 14 L 19 14 L 19 8 C 19 5 16 3 11 3 Z" fill="#00D9FF" />
-        <path d="M 13 24 C 17 24 18 22 18 19 L 18 17 L 12 17 L 12 15.5 L 20 15.5 L 20 10 C 20 7.5 18 6 15 6 L 13 6 L 13 10 C 13 12 11.5 13 9.5 13 L 5 13 L 5 19 C 5 22 8 24 13 24 Z" fill="#00FF99" />
+    <g transform="translate(282, 72)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 16.5 5 C 11.5 5 10 7.2 10 10.5 L 10 13 L 17 13 L 17 14.5 L 7.5 14.5 C 6.2 14.5 5.5 16.5 5.5 20 C 5.5 23.2 7.5 25 11.5 25 L 13.5 25 L 13.5 20.5 C 13.5 18.2 15.2 17 17.5 17 L 23.5 17 L 23.5 10.5 C 23.5 7.2 21 5 16.5 5 Z" fill="#00D9FF" fill-opacity="0.88" />
+        <circle cx="13.5" cy="8.2" r="1.4" fill="#080B12" />
+        <path d="M 17.5 29 C 22.5 29 24 26.8 24 23.5 L 24 21 L 17 21 L 17 19.5 L 26.5 19.5 C 27.8 19.5 28.5 17.5 28.5 14 C 28.5 10.8 26.5 9 22.5 9 L 20.5 9 L 20.5 13.5 C 20.5 15.8 18.8 17 16.5 17 L 10.5 17 L 10.5 23.5 C 10.5 26.8 13 29 17.5 29 Z" fill="#00FF99" fill-opacity="0.88" />
+        <circle cx="20.5" cy="25.8" r="1.4" fill="#080B12" />
       </g>
-      <text x="44" y="25" class="tech-label">Python</text>
+      <text x="52" y="28" class="tech-label">Python</text>
     </g>
 
     
-    <g transform="translate(20, 126)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 9)">
-        <rect x="3" y="3" width="21" height="21" rx="3" fill="#00FF99" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.4" />
-        <text x="13.5" y="18" text-anchor="middle" fill="#00FF99" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800">JS</text>
+    <g transform="translate(20, 128)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="6" y="6" width="22" height="22" rx="4" fill="#00FF99" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.5" />
+        <line x1="9" y1="9" x2="25" y2="9" stroke="#00D9FF" stroke-width="1.1" opacity="0.7" />
+        <text x="17" y="21.5" text-anchor="middle" fill="#00FF99" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800">JS</text>
       </g>
-      <text x="44" y="25" class="tech-label">JavaScript</text>
+      <text x="52" y="28" class="tech-label">JavaScript</text>
     </g>
 
     
-    <g transform="translate(282, 126)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 9)">
-        <rect x="3" y="3" width="21" height="21" rx="3" fill="#00D9FF" fill-opacity="0.16" stroke="#00D9FF" stroke-width="1.4" />
-        <text x="13.5" y="18" text-anchor="middle" fill="#00D9FF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800">TS</text>
+    <g transform="translate(282, 128)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="6" y="6" width="22" height="22" rx="4" fill="#00D9FF" fill-opacity="0.16" stroke="#00D9FF" stroke-width="1.5" />
+        <line x1="9" y1="9" x2="25" y2="9" stroke="#8B5CF6" stroke-width="1.1" opacity="0.8" />
+        <text x="17" y="21.5" text-anchor="middle" fill="#00D9FF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800">TS</text>
       </g>
-      <text x="44" y="25" class="tech-label">TypeScript</text>
+      <text x="52" y="28" class="tech-label">TypeScript</text>
     </g>
 
     
-    <g transform="translate(20, 178)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 9)">
-        <circle cx="13.5" cy="13.5" r="8" fill="none" stroke="#00FF99" stroke-width="1.6" stroke-dasharray="4 2" />
-        <circle cx="13.5" cy="13.5" r="3.5" fill="#00D9FF" />
+    <g transform="translate(20, 184)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <circle cx="17" cy="17" r="9.5" fill="none" stroke="#00FF99" stroke-width="1.8" stroke-dasharray="3.2 2.1" />
+        <circle cx="17" cy="17" r="6.2" fill="none" stroke="#00D9FF" stroke-width="1.3" />
+        <circle cx="17" cy="17" r="2.8" fill="#00FF99" />
       </g>
-      <text x="44" y="25" class="tech-label">Rust</text>
+      <text x="52" y="28" class="tech-label">Rust</text>
     </g>
 
     
-    <g transform="translate(282, 178)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 9)">
-        <polygon points="4,4 23,4 13.5,13.5 23,23 4,23" fill="url(#flowGrad)" fill-opacity="0.85" />
+    <g transform="translate(282, 184)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="7,7 27,7 17,17 27,27 7,27" fill="url(#flowGrad)" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="0.8" />
+        <line x1="7" y1="27" x2="17" y2="17" stroke="#8B5CF6" stroke-width="1.3" />
       </g>
-      <text x="44" y="25" class="tech-label">Kotlin</text>
+      <text x="52" y="28" class="tech-label">Kotlin</text>
     </g>
 
     
-    <g transform="translate(20, 230)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 9)">
-        <polygon points="5,4 22,4 20.5,20 13.5,23 6.5,20" fill="none" stroke="#00D9FF" stroke-width="1.5" />
-        <text x="13.5" y="16.5" text-anchor="middle" fill="#00D9FF" font-family="ui-monospace, monospace" font-size="8.5" font-weight="800">5</text>
+    <g transform="translate(20, 240)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="8,6 26,6 24.3,23.5 17,27.5 9.7,23.5" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-width="1.5" />
+        <polyline points="12.5,12 21.5,12 13,16.5 21,16.5 20.3,21.5 17,23 13.7,21.5" fill="none" stroke="#00FF99" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
       </g>
-      <text x="44" y="25" class="tech-label">HTML5</text>
+      <text x="52" y="28" class="tech-label">HTML5</text>
     </g>
 
     
-    <g transform="translate(282, 230)">
-      <rect width="244" height="42" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 9)">
-        <polygon points="5,4 22,4 20.5,20 13.5,23 6.5,20" fill="none" stroke="#8B5CF6" stroke-width="1.5" />
-        <text x="13.5" y="16.5" text-anchor="middle" fill="#00FF99" font-family="ui-monospace, monospace" font-size="8.5" font-weight="800">3</text>
+    <g transform="translate(282, 240)">
+      <rect width="244" height="48" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 7)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="8,6 26,6 24.3,23.5 17,27.5 9.7,23.5" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-width="1.5" />
+        <polyline points="12.5,12 21.5,12 14,16.5 21,16.5 20.2,21.5 17,23 13.8,21.5" fill="none" stroke="#00D9FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
       </g>
-      <text x="44" y="25" class="tech-label">CSS3</text>
+      <text x="52" y="28" class="tech-label">CSS3</text>
     </g>
   </g>
 
   
   <g id="card-frontend" transform="translate(610, 156)">
-    <rect width="546" height="292" rx="12" class="card-bg card-border-green" />
+    <rect width="546" height="312" rx="12" class="card-bg card-border-green" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[02 // UI.INTERFACE]</text>
@@ -433,68 +444,77 @@
     <line x1="20" y1="60" x2="526" y2="60" stroke="#1E293B" stroke-width="1" />
 
     
-    <g transform="translate(20, 76)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 12)">
-        <circle cx="13.5" cy="12" r="2.6" fill="#00D9FF" />
-        <ellipse cx="13.5" cy="12" rx="10.5" ry="4.2" fill="none" stroke="#00D9FF" stroke-width="1.3" />
-        <ellipse cx="13.5" cy="12" rx="10.5" ry="4.2" fill="none" stroke="#00D9FF" stroke-width="1.3" transform="rotate(60 13.5 12)" />
-        <ellipse cx="13.5" cy="12" rx="10.5" ry="4.2" fill="none" stroke="#00D9FF" stroke-width="1.3" transform="rotate(120 13.5 12)" />
+    <g transform="translate(20, 78)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <circle cx="17" cy="17" r="3.2" fill="#00D9FF" filter="url(#glowSoft)" />
+        <ellipse cx="17" cy="17" rx="12.5" ry="4.8" fill="none" stroke="#00D9FF" stroke-width="1.4" />
+        <ellipse cx="17" cy="17" rx="12.5" ry="4.8" fill="none" stroke="#00FF99" stroke-width="1.3" transform="rotate(60 17 17)" />
+        <ellipse cx="17" cy="17" rx="12.5" ry="4.8" fill="none" stroke="#8B5CF6" stroke-width="1.3" transform="rotate(120 17 17)" />
       </g>
-      <text x="44" y="28" class="tech-label">React</text>
+      <text x="52" y="31" class="tech-label">React</text>
     </g>
 
     
-    <g transform="translate(282, 76)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 12)">
-        <circle cx="13.5" cy="12" r="10" fill="#080B12" stroke="#FFFFFF" stroke-width="1.5" />
-        <path d="M 9.5 16.5 L 9.5 7.5 L 17.5 17.5" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
-        <line x1="16.5" y1="7.5" x2="16.5" y2="14" stroke="#00FF99" stroke-width="1.5" stroke-linecap="round" />
+    <g transform="translate(282, 78)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1" />
+        <circle cx="17" cy="17" r="11.5" fill="#080B12" stroke="#FFFFFF" stroke-width="1.6" />
+        <path d="M 12 22.5 L 12 11.5 L 22.5 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="20.5" y1="11.5" x2="20.5" y2="18.5" stroke="#00FF99" stroke-width="1.6" stroke-linecap="round" />
+        <circle cx="20.5" cy="11.5" r="1.5" fill="#00D9FF" />
       </g>
-      <text x="44" y="28" class="tech-label">Next.js</text>
+      <text x="52" y="31" class="tech-label">Next.js</text>
     </g>
 
     
-    <g transform="translate(20, 140)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 12)">
-        <polygon points="3,5 13.5,22 24,5 13.5,9" fill="none" stroke="#8B5CF6" stroke-width="1.5" />
-        <polygon points="13.5,3 17.5,12 13.5,11 9.5,12" fill="#00FF99" />
+    <g transform="translate(20, 148)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="6,8 17,28 28,8 17,12" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-width="1.5" stroke-linejoin="round" />
+        <polygon points="17,5 21.5,15.5 17.5,14.5 18.5,22 12.5,13.5 16.2,14" fill="#00FF99" />
       </g>
-      <text x="44" y="28" class="tech-label">Vite</text>
+      <text x="52" y="31" class="tech-label">Vite</text>
     </g>
 
     
-    <g transform="translate(282, 140)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 12)">
-        <path d="M 4 11 C 6 7 10 7 12.5 10 C 15 13 18 13 22 9 C 20 13 16 13 13.5 10 C 11 7 8 7 4 11 Z" fill="#00D9FF" />
-        <path d="M 4 17 C 6 13 10 13 12.5 16 C 15 19 18 19 22 15 C 20 19 16 19 13.5 16 C 11 13 8 13 4 17 Z" fill="#00FF99" />
+    <g transform="translate(282, 148)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 6.5 14.5 C 9 9.5 13.5 9.5 16.5 13 C 19.5 16.5 23.5 16.5 27.5 11.5 C 25 16.5 20.5 16.5 17.5 13 C 14.5 9.5 10.5 9.5 6.5 14.5 Z" fill="#00D9FF" />
+        <path d="M 6.5 21.5 C 9 16.5 13.5 16.5 16.5 20 C 19.5 23.5 23.5 23.5 27.5 18.5 C 25 23.5 20.5 23.5 17.5 20 C 14.5 16.5 10.5 16.5 6.5 21.5 Z" fill="#00FF99" />
       </g>
-      <text x="44" y="28" class="tech-label">Tailwind CSS</text>
+      <text x="52" y="31" class="tech-label">Tailwind CSS</text>
     </g>
 
     
-    <g transform="translate(20, 204)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 12)">
-        <circle cx="13.5" cy="12" r="9" fill="none" stroke="#8B5CF6" stroke-width="1.5" />
-        <circle cx="13.5" cy="5.5" r="2.2" fill="#00D9FF" />
-        <circle cx="8" cy="16.5" r="2.2" fill="#00FF99" />
-        <circle cx="19" cy="16.5" r="2.2" fill="#00D9FF" />
+    <g transform="translate(20, 218)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 17 6.5 A 10.5 10.5 0 1 1 7.2 20.5" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M 17 6.5 C 22 6.5 25.5 10 26.5 14" fill="none" stroke="#00D9FF" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="17" cy="6.5" r="2.6" fill="#00D9FF" />
+        <circle cx="9.2" cy="22" r="2.6" fill="#00FF99" />
+        <circle cx="24.8" cy="22" r="2.6" fill="#8B5CF6" />
       </g>
-      <text x="44" y="28" class="tech-label">Redux</text>
+      <text x="52" y="31" class="tech-label">Redux</text>
     </g>
 
     
-    <g transform="translate(282, 204)">
-      <rect width="244" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 12)">
-        <circle cx="10" cy="15" r="5.5" fill="none" stroke="#00FF99" stroke-width="1.6" />
-        <circle cx="17" cy="9" r="5.5" fill="none" stroke="#00D9FF" stroke-width="1.6" />
+    <g transform="translate(282, 218)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <circle cx="13" cy="20.5" r="7" fill="#00FF99" fill-opacity="0.14" stroke="#00FF99" stroke-width="1.7" />
+        <circle cx="21" cy="13.5" r="7" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-width="1.7" />
+        <circle cx="17" cy="17" r="2" fill="#FFFFFF" />
       </g>
-      <text x="44" y="28" class="tech-label">Tauri</text>
+      <text x="52" y="31" class="tech-label">Tauri</text>
     </g>
   </g>
 
@@ -503,8 +523,8 @@
   
 
   
-  <g id="card-backend" transform="translate(44, 508)">
-    <rect width="546" height="200" rx="12" class="card-bg card-border-purple" />
+  <g id="card-backend" transform="translate(44, 516)">
+    <rect width="546" height="216" rx="12" class="card-bg card-border-purple" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[03 // SERVER.APIS]</text>
@@ -517,43 +537,50 @@
 
     
     <g transform="translate(20, 76)">
-      <rect width="162" height="46" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 11)">
-        <polygon points="13.5,2 23,7.5 23,18.5 13.5,24 4,18.5 4,7.5" fill="#00FF99" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.5" />
-        <text x="13.5" y="16.5" text-anchor="middle" fill="#00FF99" font-family="ui-monospace, monospace" font-size="8.5" font-weight="800">JS</text>
+      <rect width="162" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="17,4 28,10.5 28,23.5 17,30 6,23.5 6,10.5" fill="#00FF99" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.6" />
+        <circle cx="17" cy="17" r="5" fill="none" stroke="#00D9FF" stroke-width="1.3" />
+        <text x="17" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="7.5" font-weight="800">JS</text>
       </g>
-      <text x="42" y="27" class="tech-label">Node.js</text>
+      <text x="48" y="31" class="tech-label">Node.js</text>
     </g>
 
     
     <g transform="translate(192, 76)">
-      <rect width="162" height="46" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 11)">
-        <rect x="3" y="5" width="21" height="14" rx="3" fill="#080B12" stroke="#00D9FF" stroke-width="1.4" />
-        <text x="13.5" y="15" text-anchor="middle" fill="#00D9FF" font-family="ui-monospace, monospace" font-size="8" font-weight="800">EX</text>
+      <rect width="162" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="5" y="7" width="24" height="20" rx="4" fill="#080B12" stroke="#00D9FF" stroke-width="1.5" />
+        <circle cx="9.5" cy="11.5" r="1.4" fill="#00FF99" />
+        <circle cx="14" cy="11.5" r="1.4" fill="#8B5CF6" />
+        <text x="17" y="22" text-anchor="middle" fill="#00D9FF" font-family="ui-monospace, monospace" font-size="8.5" font-weight="800">EX</text>
       </g>
-      <text x="42" y="27" class="tech-label">Express.js</text>
+      <text x="48" y="31" class="tech-label">Express.js</text>
     </g>
 
     
     <g transform="translate(364, 76)">
-      <rect width="162" height="46" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 11)">
-        <circle cx="13.5" cy="13" r="10" fill="#00FF99" fill-opacity="0.14" stroke="#00FF99" stroke-width="1.5" />
-        <path d="M 14.5 7 L 9.5 13.5 L 13.5 13.5 L 12.5 19 L 17.5 12.5 L 13.5 12.5 Z" fill="#00FF99" />
+      <rect width="162" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <circle cx="17" cy="17" r="11.5" fill="#00FF99" fill-opacity="0.12" stroke="#00FF99" stroke-width="1.5" />
+        <circle cx="17" cy="17" r="8.5" fill="none" stroke="#00D9FF" stroke-width="1" stroke-dasharray="3 2" />
+        <path d="M 18.2 8.5 L 11.5 17.5 L 16.5 17.5 L 15.5 25.5 L 22.5 16.5 L 17.5 16.5 Z" fill="#00FF99" />
       </g>
-      <text x="42" y="27" class="tech-label">FastAPI</text>
+      <text x="48" y="31" class="tech-label">FastAPI</text>
     </g>
 
     
-    <rect x="20" y="138" width="506" height="40" rx="8" fill="#080B12" stroke="#1E293B" stroke-width="1" />
-    <text x="34" y="162" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">REST // GRAPHQL // ASYNC RUNTIME PIPELINE</text>
-    <circle cx="506" cy="158" r="3.5" fill="#00FF99" class="status-dot" />
+    <rect x="20" y="148" width="506" height="46" rx="8" fill="#080B12" stroke="#1E293B" stroke-width="1" />
+    <text x="34" y="175" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">REST // GRAPHQL // ASYNC RUNTIME PIPELINE</text>
+    <circle cx="506" cy="171" r="4" fill="#00FF99" class="status-dot" />
   </g>
 
   
-  <g id="card-database" transform="translate(610, 508)">
-    <rect width="546" height="200" rx="12" class="card-bg card-border-cyan" />
+  <g id="card-database" transform="translate(610, 516)">
+    <rect width="546" height="216" rx="12" class="card-bg card-border-cyan" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[04 // DATA.PERSISTENCE]</text>
@@ -566,44 +593,51 @@
 
     
     <g transform="translate(20, 74)">
-      <rect width="244" height="44" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 10)">
-        <ellipse cx="13.5" cy="7" rx="8.5" ry="3.2" fill="#080B12" stroke="#00D9FF" stroke-width="1.4" />
-        <path d="M 5 7 L 5 18 C 5 20 9 21.5 13.5 21.5 C 18 21.5 22 20 22 18 L 22 7" fill="#080B12" stroke="#00D9FF" stroke-width="1.4" />
-        <path d="M 5 12.5 C 5 14.5 9 16 13.5 16 C 18 16 22 14.5 22 12.5" fill="none" stroke="#8B5CF6" stroke-width="1.2" />
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <ellipse cx="17" cy="9" rx="9.5" ry="3.5" fill="#00D9FF" fill-opacity="0.2" stroke="#00D9FF" stroke-width="1.5" />
+        <path d="M 7.5 9 L 7.5 24 C 7.5 26.2 11.7 28 17 28 C 22.3 28 26.5 26.2 26.5 24 L 26.5 9" fill="none" stroke="#00D9FF" stroke-width="1.5" />
+        <path d="M 7.5 16.5 C 7.5 18.7 11.7 20.5 17 20.5 C 22.3 20.5 26.5 18.7 26.5 16.5" fill="none" stroke="#8B5CF6" stroke-width="1.3" />
+        <circle cx="22.5" cy="23.5" r="1.4" fill="#00FF99" />
       </g>
-      <text x="44" y="26" class="tech-label">PostgreSQL</text>
+      <text x="52" y="31" class="tech-label">PostgreSQL</text>
     </g>
 
     
     <g transform="translate(282, 74)">
-      <rect width="244" height="44" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 10)">
-        <path d="M 13.5 3 C 19 8 20 15 13.5 22 C 7 15 8 8 13.5 3 Z" fill="#00FF99" fill-opacity="0.2" stroke="#00FF99" stroke-width="1.5" />
-        <line x1="13.5" y1="5" x2="13.5" y2="22" stroke="#00FF99" stroke-width="1.3" />
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 17 5 C 24.5 11.5 25.5 21 17 29.5 C 8.5 21 9.5 11.5 17 5 Z" fill="#00FF99" fill-opacity="0.22" stroke="#00FF99" stroke-width="1.5" />
+        <line x1="17" y1="7" x2="17" y2="29.5" stroke="#00D9FF" stroke-width="1.4" stroke-linecap="round" />
+        <line x1="17" y1="16" x2="20.5" y2="13.5" stroke="#00FF99" stroke-width="1.1" />
       </g>
-      <text x="44" y="26" class="tech-label">MongoDB</text>
+      <text x="52" y="31" class="tech-label">MongoDB</text>
     </g>
 
     
-    <g transform="translate(20, 132)">
-      <rect width="244" height="44" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(10, 10)">
-        <rect x="5" y="5" width="17" height="17" rx="3" fill="#080B12" stroke="#00D9FF" stroke-width="1.4" />
-        <line x1="8" y1="10" x2="19" y2="10" stroke="#00D9FF" stroke-width="1.3" />
-        <line x1="8" y1="14" x2="16" y2="14" stroke="#00FF99" stroke-width="1.3" />
-        <line x1="8" y1="18" x2="14" y2="18" stroke="#8B5CF6" stroke-width="1.3" />
+    <g transform="translate(20, 142)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="7" y="7" width="20" height="20" rx="3.5" fill="#080B12" stroke="#00D9FF" stroke-width="1.5" />
+        <line x1="10.5" y1="12.5" x2="23.5" y2="12.5" stroke="#00D9FF" stroke-width="1.4" />
+        <line x1="10.5" y1="17" x2="21" y2="17" stroke="#00FF99" stroke-width="1.4" />
+        <line x1="10.5" y1="21.5" x2="18.5" y2="21.5" stroke="#8B5CF6" stroke-width="1.4" />
       </g>
-      <text x="44" y="26" class="tech-label">SQLite</text>
+      <text x="52" y="31" class="tech-label">SQLite</text>
     </g>
 
     
-    <g transform="translate(282, 132)">
-      <rect width="244" height="44" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(10, 10)">
-        <polygon points="15,3 5,15 13,15 12,23 22,11 14,11" fill="#00FF99" fill-opacity="0.25" stroke="#00FF99" stroke-width="1.5" stroke-linejoin="round" />
+    <g transform="translate(282, 142)">
+      <rect width="244" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <polygon points="19,5 7.5,18.5 16.5,18.5 15,29 26.5,15.5 17.5,15.5" fill="#00FF99" fill-opacity="0.26" stroke="#00FF99" stroke-width="1.6" stroke-linejoin="round" />
+        <circle cx="17" cy="17" r="1.5" fill="#00D9FF" />
       </g>
-      <text x="44" y="26" class="tech-label">Supabase</text>
+      <text x="52" y="31" class="tech-label">Supabase</text>
     </g>
   </g>
 
@@ -612,8 +646,8 @@
   
 
   
-  <g id="card-ai" transform="translate(44, 784)">
-    <rect width="546" height="140" rx="12" class="card-bg card-border-purple" />
+  <g id="card-ai" transform="translate(44, 772)">
+    <rect width="546" height="144" rx="12" class="card-bg card-border-purple" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[05 // NEURAL.INTELLIGENCE]</text>
@@ -626,19 +660,21 @@
 
     
     <g transform="translate(20, 74)">
-      <rect width="506" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float" transform="translate(12, 12)">
-        <path d="M 13.5 3 L 21 10.5 C 24 13.5 24 18.5 21 21.5 C 18 24.5 9 24.5 6 21.5 C 3 18.5 3 13.5 6 10.5 L 13.5 3 Z" fill="none" stroke="#00FF99" stroke-width="1.5" />
-        <circle cx="16.5" cy="9.5" r="2" fill="#00D9FF" />
+      <rect width="506" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+        <path d="M 17 5 L 25 13 C 28.5 16.5 28.5 22.5 25 26 C 21.5 29.5 12.5 29.5 9 26 C 5.5 22.5 5.5 16.5 9 13 L 17 5 Z" fill="#8B5CF6" fill-opacity="0.16" stroke="#00FF99" stroke-width="1.6" />
+        <circle cx="20.5" cy="12" r="2.3" fill="#00D9FF" filter="url(#glowSoft)" />
+        <circle cx="13.5" cy="21" r="1.6" fill="#00FF99" />
       </g>
-      <text x="48" y="28" class="tech-label">PyTorch</text>
-      <text x="492" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">TENSORS // DEEP LEARNING</text>
+      <text x="52" y="31" class="tech-label">PyTorch</text>
+      <text x="492" y="31" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">TENSORS // DEEP LEARNING</text>
     </g>
   </g>
 
   
-  <g id="card-visualization" transform="translate(610, 784)">
-    <rect width="546" height="140" rx="12" class="card-bg card-border-green" />
+  <g id="card-visualization" transform="translate(610, 772)">
+    <rect width="546" height="144" rx="12" class="card-bg card-border-green" />
     <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="28" class="cat-id">[07 // DATA.VISUALIZATION]</text>
@@ -651,26 +687,29 @@
 
     
     <g transform="translate(20, 74)">
-      <rect width="506" height="48" rx="8" class="tech-pill" />
-      <g class="icon-float-alt" transform="translate(12, 12)">
-        <rect x="4" y="13" width="4" height="9" rx="1" fill="#00D9FF" />
-        <rect x="11" y="8" width="4" height="14" rx="1" fill="#00FF99" />
-        <rect x="18" y="4" width="4" height="18" rx="1" fill="#8B5CF6" />
+      <rect width="506" height="54" rx="8" class="tech-pill" />
+      <g class="icon-float-alt" transform="translate(8, 10)">
+        <rect width="34" height="34" rx="7" fill="#0D1117" stroke="#00FF99" stroke-opacity="0.35" stroke-width="1" />
+        <polyline points="7,7 7,27 27,27" fill="none" stroke="#64748B" stroke-width="1.3" stroke-linecap="round" />
+        <rect x="10.5" y="18" width="4" height="8" rx="1" fill="#00D9FF" />
+        <rect x="16.5" y="13" width="4" height="13" rx="1" fill="#00FF99" />
+        <rect x="22.5" y="8" width="4" height="18" rx="1" fill="#8B5CF6" />
+        <polyline points="12.5,15 18.5,10.5 24.5,6.5" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" />
       </g>
-      <text x="48" y="28" class="tech-label">D3.js</text>
-      <text x="492" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">INTERACTIVE CHARTS // SVG SCALES</text>
+      <text x="52" y="31" class="tech-label">D3.js</text>
+      <text x="492" y="31" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">INTERACTIVE CHARTS // SVG SCALES</text>
     </g>
   </g>
 
   
   
   
-  <g id="card-devtools" transform="translate(44, 940)">
-    <rect width="1112" height="106" rx="12" class="card-bg card-border-cyan" />
+  <g id="card-devtools" transform="translate(44, 944)">
+    <rect width="1112" height="124" rx="12" class="card-bg card-border-cyan" />
     <rect x="0" y="0" width="1112" height="4" rx="2" fill="url(#accentBar)" />
 
     <text x="20" y="26" class="cat-id">[06 // WORKFLOW.INFRASTRUCTURE]</text>
-    <text x="195" y="27" class="cat-title">Developer Tools &amp; Platforms</text>
+    <text x="200" y="27" class="cat-title">Developer Tools &amp; Platforms</text>
     <rect x="1008" y="16" width="84" height="6" rx="3" fill="#080B12" stroke="#00D9FF" stroke-opacity="0.3" stroke-width="0.8" />
     <rect x="1008" y="16" width="76" height="6" rx="3" fill="#00D9FF">
       <animate attributeName="width" values="62;82;62" dur="5s" repeatCount="indefinite" />
@@ -680,74 +719,84 @@
     
     
     <g transform="translate(20, 46)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <circle cx="15" cy="12" r="3" fill="#00FF99" />
-      <circle cx="23" cy="8" r="2.2" fill="#00D9FF" />
-      <line x1="15" y1="12" x2="23" y2="8" stroke="#00D9FF" stroke-width="1.2" />
-      <text x="34" y="16" class="tech-label">Git</text>
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <circle cx="16" cy="21" r="3.2" fill="#00FF99" />
+      <circle cx="16" cy="11" r="2.6" fill="#00D9FF" />
+      <circle cx="25" cy="13" r="2.8" fill="#8B5CF6" />
+      <line x1="16" y1="11" x2="16" y2="21" stroke="#00FF99" stroke-width="1.4" />
+      <path d="M 16 18 Q 20.5 18 25 13" fill="none" stroke="#00D9FF" stroke-width="1.4" />
+      <text x="38" y="20" class="tech-label">Git</text>
     </g>
 
     
     <g transform="translate(288, 46)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <circle cx="18" cy="12" r="6.5" fill="none" stroke="#FFFFFF" stroke-width="1.3" />
-      <text x="34" y="16" class="tech-label">GitHub</text>
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <circle cx="20" cy="16" r="8.5" fill="none" stroke="#FFFFFF" stroke-width="1.5" />
+      <circle cx="20" cy="16" r="3.5" fill="#00D9FF" />
+      <line x1="20" y1="7.5" x2="20" y2="12.5" stroke="#00FF99" stroke-width="1.3" />
+      <text x="38" y="20" class="tech-label">GitHub</text>
     </g>
 
     
     <g transform="translate(556, 46)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <rect x="11" y="11" width="14" height="7" rx="1.5" fill="#00D9FF" fill-opacity="0.25" stroke="#00D9FF" stroke-width="1.2" />
-      <rect x="13" y="8" width="4" height="3" fill="#00D9FF" />
-      <rect x="18" y="8" width="4" height="3" fill="#00FF99" />
-      <text x="34" y="16" class="tech-label">Docker</text>
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <rect x="11" y="15" width="18" height="8" rx="1.8" fill="#00D9FF" fill-opacity="0.22" stroke="#00D9FF" stroke-width="1.4" />
+      <rect x="13" y="10" width="4.5" height="4" rx="0.8" fill="#00D9FF" />
+      <rect x="18.5" y="10" width="4.5" height="4" rx="0.8" fill="#00FF99" />
+      <rect x="24" y="10" width="4.5" height="4" rx="0.8" fill="#8B5CF6" />
+      <text x="38" y="20" class="tech-label">Docker</text>
     </g>
 
     
     <g transform="translate(824, 46)">
-      <rect width="268" height="24" rx="5" class="tech-pill" />
-      <ellipse cx="18" cy="12" rx="5.5" ry="7" fill="none" stroke="#00FF99" stroke-width="1.3" />
-      <circle cx="16.2" cy="10.5" r="1.1" fill="#FFFFFF" />
-      <circle cx="19.8" cy="10.5" r="1.1" fill="#FFFFFF" />
-      <text x="34" y="16" class="tech-label">Linux</text>
+      <rect width="268" height="32" rx="6" class="tech-pill" />
+      <ellipse cx="20" cy="16" rx="7" ry="9" fill="#00FF99" fill-opacity="0.14" stroke="#00FF99" stroke-width="1.5" />
+      <circle cx="17.6" cy="14" r="1.4" fill="#FFFFFF" />
+      <circle cx="22.4" cy="14" r="1.4" fill="#FFFFFF" />
+      <polygon points="18.5,17 21.5,17 20,19.5" fill="#00D9FF" />
+      <text x="38" y="20" class="tech-label">Linux</text>
     </g>
 
     
-    <g transform="translate(20, 74)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <circle cx="18" cy="12" r="6" fill="none" stroke="#8B5CF6" stroke-width="1.3" />
-      <circle cx="18" cy="6" r="1.6" fill="#00D9FF" />
-      <circle cx="13" cy="15" r="1.6" fill="#00FF99" />
-      <circle cx="23" cy="15" r="1.6" fill="#00FF99" />
-      <text x="34" y="16" class="tech-label">Ubuntu</text>
+    
+    <g transform="translate(20, 84)">
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <circle cx="20" cy="16" r="7.5" fill="none" stroke="#8B5CF6" stroke-width="1.5" />
+      <circle cx="20" cy="8.5" r="2.2" fill="#00D9FF" />
+      <circle cx="13.5" cy="20" r="2.2" fill="#00FF99" />
+      <circle cx="26.5" cy="20" r="2.2" fill="#00FF99" />
+      <text x="38" y="20" class="tech-label">Ubuntu</text>
     </g>
 
     
-    <g transform="translate(288, 74)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <text x="11" y="16" fill="#00FF99" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800">&gt;_</text>
-      <text x="34" y="16" class="tech-label">Bash</text>
+    <g transform="translate(288, 84)">
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <rect x="10" y="9" width="20" height="14" rx="2.5" fill="#080B12" stroke="#00FF99" stroke-width="1.3" />
+      <polyline points="13.5,13.5 16.5,16 13.5,18.5" fill="none" stroke="#00FF99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="19" y1="18.5" x2="25" y2="18.5" stroke="#00D9FF" stroke-width="1.4" stroke-linecap="round" />
+      <text x="38" y="20" class="tech-label">Bash</text>
     </g>
 
     
-    <g transform="translate(556, 74)">
-      <rect width="258" height="24" rx="5" class="tech-pill" />
-      <polygon points="12,7 23,18 19,20 12,13" fill="#00D9FF" />
-      <polygon points="23,6 12,17 12,13 19,6" fill="#00FF99" />
-      <text x="34" y="16" class="tech-label">VS Code</text>
+    <g transform="translate(556, 84)">
+      <rect width="258" height="32" rx="6" class="tech-pill" />
+      <polygon points="12,10 27,23 22,25.5 12,15.5" fill="#00D9FF" />
+      <polygon points="27,9 12,22 12,17 22,7" fill="#00FF99" />
+      <text x="38" y="20" class="tech-label">VS Code</text>
     </g>
 
     
-    <g transform="translate(824, 74)">
-      <rect width="268" height="24" rx="5" class="tech-pill" />
-      <circle cx="18" cy="12" r="6.5" fill="none" stroke="#00D9FF" stroke-width="1.3" />
-      <line x1="15" y1="15" x2="22" y2="8" stroke="#00FF99" stroke-width="1.5" stroke-linecap="round" />
-      <text x="34" y="16" class="tech-label">Postman</text>
+    <g transform="translate(824, 84)">
+      <rect width="268" height="32" rx="6" class="tech-pill" />
+      <circle cx="20" cy="16" r="8.5" fill="#00D9FF" fill-opacity="0.12" stroke="#00D9FF" stroke-width="1.5" />
+      <line x1="15.5" y1="20.5" x2="24" y2="12" stroke="#00FF99" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="24" cy="12" r="2" fill="#8B5CF6" />
+      <text x="38" y="20" class="tech-label">Postman</text>
     </g>
   </g>
 
   
   <g id="footer-strip">
-    <text x="600" y="1060" text-anchor="middle" class="footer-tagline" filter="url(#glowSoft)">ALWAYS EXPLORING. ALWAYS BUILDING.</text>
+    <text x="600" y="1096" text-anchor="middle" class="footer-tagline" filter="url(#glowSoft)">ALWAYS EXPLORING. ALWAYS BUILDING.</text>
   </g>
 </svg>
