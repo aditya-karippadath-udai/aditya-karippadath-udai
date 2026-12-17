@@ -88,13 +88,13 @@ Cross-platform task management application inspired by Todoist.
 <tr>
 <td width="50%">
 
-### 🐍 PyLite IDE
+### 🔐 File Encryption Tool
 
-Browser-based Python IDE with Monaco Editor and Pyodide WebAssembly execution.
+Desktop application for securely encrypting and decrypting files, with a modern user interface and Tauri-powered native functionality.
 
-**Tech:** React, TypeScript, Monaco, Pyodide
+**Tech:** React, TypeScript, Tauri, Rust
 
-[View Repository](https://github.com/aditya-karippadath-udai/Web-IDE)
+[View Repository](https://github.com/aditya-karippadath-udai/File-Encrypt-Frontend)
 
 </td>
 <td width="50%">
